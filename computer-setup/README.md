@@ -21,6 +21,13 @@
     - [MeetingBar](https://meetingbar.app/)
     - [Rectangle](https://rectangleapp.com/)
     - [Stats](https://github.com/exelban/stats)
+3. In Google Chrome, add the following shortcuts in <chrome://settings/searchEngines>:
+
+   | Name | Shortcut | URL with %s in place of query |
+   | ------ | ---------- | ------------------------------- |
+   | AWS Permissions Reference | aws | <https://aws.permissions.cloud/iam/%s> |
+   | History | h | <chrome://history/?q=%s> |
+   | YouTube | y | <https://www.youtube.com/results?search_query=%s> |
 
 ## iTerm configuration
 
